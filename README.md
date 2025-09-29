@@ -31,3 +31,38 @@ Python ile geliştirilmiş, gelir ve giderlerinizi komut satırı üzerinden bir
     ```bash
     python budget_app.py
     ```
+
+
+# Budget Tracking CLI
+
+A simple budget tracking application developed with Python that allows you to record your income and expenses to a CSV file directly from the command line.
+
+## Features
+
+- Add income and expenses
+- View total balance and a financial summary
+- Generate detailed transaction reports using the **pandas** library
+- Permanently store all data in a `transactions.csv` file
+
+## Technologies
+
+- Python 3
+- Pandas
+
+## Installation and Running
+
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/akadirsanli/butcetakip.git](https://github.com/akadirsanli/butcetakip.git)
+    cd butcetakip
+    ```
+
+2.  **Install the necessary library:**
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+3.  **Start the application:**
+    ```bash
+    python budget_app.py
+    ```
